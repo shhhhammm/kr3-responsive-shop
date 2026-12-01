@@ -140,7 +140,7 @@ kr3-responsive-shop/
 
 ## Lighthouse
 
-Отчёт Lighthouse пока не получен: при установке Lighthouse соединение с npm registry завершилось по тайм-ауту. Необходимо выполнить аудит `index.html`, `catalog.html` и `order.html` в Chrome DevTools и сохранить отчёты в `lighthouse/`.
+Проверены `index.html`, `catalog.html` и `order.html` в мобильном режиме Lighthouse 13.6.0. При повторном запуске каждая страница получила 100/100 в категории Accessibility. HTML-отчёты сохранены в папке `lighthouse/`. Автоматический аудит не заменяет проверку клавиатурой и вспомогательными технологиями.
 
 ## Исправления доступности
 
