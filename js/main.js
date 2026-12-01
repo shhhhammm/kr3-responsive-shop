@@ -166,3 +166,10 @@ if (orderDialog) {
     document.getElementById('success-message').focus();
   });
 }
+
+const standaloneOrder = document.getElementById('standalone-order');
+standaloneOrder?.addEventListener('submit', (event) => {
+  event.preventDefault();
+  standaloneOrder.hidden = true;
+  document.getElementById('standalone-success').hidden = false;
+});
