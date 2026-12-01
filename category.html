@@ -9,6 +9,7 @@
     />
     <title>Периферия — ShopProject</title>
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
     <script src="js/main.js" defer></script>
     <script src="js/catalog.js" defer></script>
   </head>
@@ -94,11 +95,11 @@
             <article class="product-card product-card--featured" id="product-1" data-category="peripherals" data-price="1000">
               <span class="product-card__badge">Хит</span>
               <div class="product-card__media">
-                <img class="product-card__img" src="images/mouse.webp" width="800" height="600" alt="Чёрная беспроводная компьютерная мышь" loading="lazy" decoding="async" />
+                <img class="product-card__img" src="images/mouse.webp" srcset="images/mouse-400.webp 400w, images/mouse.webp 800w" sizes="(min-width: 1200px) 350px, (min-width: 768px) 45vw, 90vw" width="800" height="600" alt="Чёрная беспроводная компьютерная мышь" loading="lazy" decoding="async" />
                 <span class="product-card__fallback" hidden>Фотография временно недоступна</span>
               </div>
               <p class="product-card__category"><a href="category.html">Периферия</a></p>
-              <h3 class="product-card__title">Беспроводная мышь</h3>
+              <h3 class="product-card__title"><a href="product.html">Беспроводная мышь</a></h3>
               <p class="product-card__description">Тихие кнопки, три режима чувствительности и USB-приёмник для ноутбука.</p>
               <p class="product-card__price">1 000 руб.</p>
               <button class="button button--primary product-card__button" type="button" data-product="Беспроводная мышь" aria-haspopup="dialog" aria-controls="order-dialog" aria-label="Заказать: Беспроводная мышь">Заказать</button>
