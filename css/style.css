@@ -825,3 +825,10 @@ a.button--primary:hover {
 }
 
 .image-note { color: var(--color-muted); font-size: 0.875rem; }
+
+/* Единый видимый фокус для всех элементов, в том числе summary и таблицы. */
+:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 3px;
+  scroll-margin-block: calc(var(--site-header-height, 0px) + var(--space-md)) 72px;
+}
